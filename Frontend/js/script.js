@@ -1,16 +1,13 @@
-// Dummy statement for testing
-console.log("Dummy statement: Portfolio loaded successfully.");
-
 // Typing Effect
-const textToType = "Krishna";
+const textToType = "Katla Srisai";
 const typingElement = document.querySelector('.typing-text');
 let typeIndex = 0;
 
 function typeText() {
-    if (typeIndex < textToType.length) {
+    if (typingElement && typeIndex < textToType.length) {
         typingElement.textContent += textToType.charAt(typeIndex);
         typeIndex++;
-        setTimeout(typeText, 150);
+        setTimeout(typeText, 120);
     }
 }
 
@@ -47,11 +44,6 @@ const counterObserver = new IntersectionObserver(animateCounters, {
 
 counters.forEach(counter => {
     counterObserver.observe(counter);
-});
-
-// Initialize Typing on Load
-document.addEventListener('DOMContentLoaded', () => {
-    setTimeout(typeText, 1000); // Start after 1s delay
 });
 
 // Three.js 3D Background
@@ -199,8 +191,6 @@ document.getElementById("contactForm").addEventListener("submit", async function
         console.error(err);
     }
 });
-
-// Place file in public folder: public/documents/resume.pdf
 
 // Architecture Image Popup Logic
 document.addEventListener('DOMContentLoaded', () => {
